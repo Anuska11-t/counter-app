@@ -14,10 +14,10 @@ export default function Form() {
     event.preventDefault();
 
     setIsLoggedIn(true);
-    setTimeout(()=> {
-        setFullname('');
-    setEmail('');
-    },2000);
+    setTimeout(() => {
+      setFullname("");
+      setEmail("");
+    }, 2000);
   }
 
   function handleFullnameChange(event) {
